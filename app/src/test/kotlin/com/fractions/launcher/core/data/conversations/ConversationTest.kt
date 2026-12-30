@@ -68,14 +68,22 @@ class ConversationTest {
     @Test
     fun `a release build never reads the test app`() {
         val test = ChatApps.testApp.packageName
-        assertFalse(test in ChatApps.accepted(Settings(readRealApps = true), debug = false))
-        assertEquals(emptySet<String>(), ChatApps.accepted(Settings(conversationApps = setOf(test)), debug = false))
+        assertFalse(test in ChatApps.accepted(Settings(readRealApps = true, conversationsSetupDone = true), debug = false))
+        assertEquals(emptySet<String>(), ChatApps.accepted(Settings(conversationApps = setOf(test), conversationsSetupDone = true), debug = false))
+    }
+
+    @Test
+    fun `a release build reads nothing before the setup is finished`() {
+        val chosen = Settings(conversationApps = setOf("com.whatsapp"))
+        assertEquals(emptySet<String>(), ChatApps.accepted(Settings(), debug = false))
+        assertEquals(emptySet<String>(), ChatApps.accepted(chosen, debug = false))
+        assertEquals(setOf("com.whatsapp"), ChatApps.accepted(chosen.copy(conversationsSetupDone = true), debug = false))
     }
 
     @Test
     fun `Fractions never reads its own notifications`() {
         val own = "com.fractions.launcher"
-        val settings = Settings(readRealApps = true, conversationApps = setOf(own, "com.whatsapp"))
+        val settings = Settings(readRealApps = true, conversationApps = setOf(own, "com.whatsapp"), conversationsSetupDone = true)
         assertFalse(own in ChatApps.accepted(settings, debug = true))
         assertFalse(own in ChatApps.accepted(settings, debug = false))
     }

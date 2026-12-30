@@ -36,6 +36,7 @@
 - Without a weather card, the app makes no connection at all.
 - A web search opens in your browser, after you tap it.
 - Usage times, notes and messages stay on the phone.
+- Messages are read only after you finish the setup of Conversations, and only from the chat apps you leave switched on there. Until then, notification access serves the media player and the dots on tiles.
 
 ## Battery
 
@@ -45,7 +46,17 @@
 
 ## Install
 
-Needs Android 8.1 or newer. There is no ready-made download yet, so build it yourself:
+**[Download the latest APK](https://github.com/octane786astra-beep/fractions/releases/latest)** (Android 8.1 or newer)
+
+1. Open the downloaded file on your phone and allow your browser or file manager to install apps when Android asks.
+2. Open Fractions and choose it as home app.
+3. Android 13 and newer hold back some permissions of apps from outside a store. If a switch is grey or says "Restricted setting", open Settings > Apps > Fractions, tap the menu with three dots and choose "Allow restricted settings". Then switch the permission on.
+
+Samsung's Auto Blocker and Google Play Protect can stop or question the installation. In Brazil, Indonesia, Singapore and Thailand Android also asks for a [one-time setup](https://developer.android.com/developer-verification) before it installs apps of developers who are not registered with Google. Fractions is not registered.
+
+To go back, choose your old home app in Settings > Apps > Default apps, or uninstall Fractions.
+
+### Build it yourself
 
 1. Install JDK 17 or newer and the Android SDK with platform 37.
 2. Write the SDK's path into `local.properties`: `sdk.dir=/path/to/sdk`
@@ -56,10 +67,8 @@ Needs Android 8.1 or newer. There is no ready-made download yet, so build it you
 adb install -r app/build/outputs/apk/smooth/app-smooth.apk
 ```
 
-4. Open Fractions and choose it as home app.
-
-`smooth` is the build for daily use. `:app:assembleDebug` is for development and slower.
-In both, Conversations reads only the test app `:fakechat` until you turn on "Real apps" under Settings > Conversations.
+`smooth` is made for daily use, `:app:assembleDebug` is for development and slower. In both, Conversations reads only the test app `:fakechat` until you turn on "Real apps" under Settings > Conversations.
+Your own build and the download are signed with different keys. To change from one to the other, uninstall first. That deletes the app's data.
 
 ## Permissions
 

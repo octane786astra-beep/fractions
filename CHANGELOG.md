@@ -9,3 +9,4 @@ First public version.
 - Usage goals with reminders, four themes, icon packs, wallpapers, backup and restore.
 - Internet only for the weather.
 - Hidden pages and the switched-off screen cause no work.
+- Download: a signed APK. Chats are read only after the setup of Conversations is finished. A hint for permissions that Android restricts. Fixed a possible crash of the fingerprint dialog on Android 8.1.

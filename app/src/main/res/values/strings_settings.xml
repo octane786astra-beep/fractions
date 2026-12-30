@@ -144,6 +144,7 @@
 
     <!-- Permissions -->
     <string name="settings_permissions_text">Tap to grant or revoke a permission. Long press to see what it is for.</string>
+    <string name="settings_permissions_restricted">Does Android call a setting restricted? Open the App info of Fractions, tap the menu with three dots and choose “Allow restricted settings”.</string>
     <string name="settings_permission_granted">Granted</string>
     <string name="settings_permission_missing">Not granted</string>
     <string name="settings_permission_details">Show details</string>

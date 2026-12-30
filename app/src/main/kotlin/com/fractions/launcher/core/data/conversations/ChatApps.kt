@@ -26,11 +26,14 @@ object ChatApps {
 
     fun chosen(selection: Set<String>?): Set<String> = selection?.intersect(packages) ?: packages
 
-    /** The packages that may be read. A debug build keeps away from real chats until the user allows it. */
+    /**
+     * The packages that may be read. Notification access is also given for the media player, so nothing is read before the
+     * user has finished the setup of Conversations. A debug build keeps away from real chats until the user allows it.
+     */
     fun accepted(settings: Settings, debug: Boolean): Set<String> {
         val chosen = chosen(settings.conversationApps)
         return when {
-            !debug -> chosen
+            !debug -> if (settings.conversationsSetupDone) chosen else emptySet()
             settings.readRealApps -> chosen + testApp.packageName
             else -> setOf(testApp.packageName)
         }

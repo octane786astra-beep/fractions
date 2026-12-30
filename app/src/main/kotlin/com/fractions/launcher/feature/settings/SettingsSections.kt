@@ -1,5 +1,6 @@
 package com.fractions.launcher.feature.settings
 
+import android.os.Build
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Text
@@ -184,8 +185,11 @@ private fun Search(settings: Settings, actions: SettingsActions) {
 
 @Composable
 private fun PermissionList(granted: Set<AppPermission>, actions: SettingsActions) {
+    // Android 13 and later hold back some permissions of an app that did not come from a store.
+    val mayBeRestricted = Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && permissionInfos.any { it.permission !in granted }
+    val text = stringResource(R.string.settings_permissions_text)
     Text(
-        stringResource(R.string.settings_permissions_text),
+        if (mayBeRestricted) text + "\n\n" + stringResource(R.string.settings_permissions_restricted) else text,
         Modifier.padding(start = SettingsSize.EntryStart, end = SettingsSize.EntryEnd, top = Space.x4, bottom = Space.x8),
         style = FractionsType.bodySmall, color = FractionsTheme.colors.description,
     )

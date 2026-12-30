@@ -9,6 +9,7 @@
 | [OkHttp](https://github.com/square/okhttp) | Apache License 2.0 |
 | [Coil](https://github.com/coil-kt/coil) | Apache License 2.0 |
 | [Gradle](https://github.com/gradle/gradle) wrapper | Apache License 2.0 |
+| [Public Suffix List](https://publicsuffix.org), part of OkHttp | [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/) |
 | Weather data by [Open-Meteo.com](https://open-meteo.com) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-The Apache License 2.0 is available at https://www.apache.org/licenses/LICENSE-2.0.
+The Apache License 2.0 is in [licenses/Apache-2.0.txt](licenses/Apache-2.0.txt). Both licence texts are also inside the app, in its `assets` folder.

@@ -1,3 +1,4 @@
+import java.util.Properties
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -8,6 +9,10 @@ plugins {
   alias(libs.plugins.hilt)
 }
 
+// The release key stays outside the repository. Without this file a release build is left unsigned.
+val signing = rootProject.file("keystore.properties").takeIf { it.exists() }
+  ?.let { file -> Properties().apply { file.inputStream().use(::load) } }
+
 android {
   namespace = "com.fractions.launcher"
   compileSdk = 37
@@ -17,6 +22,18 @@ android {
     targetSdk = 35
     versionCode = 7
     versionName = "0.7.0"
+  }
+  // The licence texts travel inside the app, as the licences ask.
+  sourceSets { getByName("main") { assets.directories.add("$rootDir/licenses") } }
+  signingConfigs {
+    signing?.let { key ->
+      create("release") {
+        storeFile = file(key.getProperty("storeFile"))
+        storePassword = key.getProperty("storePassword")
+        keyAlias = key.getProperty("keyAlias")
+        keyPassword = key.getProperty("keyPassword")
+      }
+    }
   }
   buildTypes {
     // TEST_BUILD: chats come only from the test app until the user allows real ones, and goals of one minute are offered.
@@ -30,6 +47,7 @@ android {
     }
     release {
       buildConfigField("boolean", "TEST_BUILD", "false")
+      signingConfig = signingConfigs.findByName("release")
       isMinifyEnabled = false
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
     }
