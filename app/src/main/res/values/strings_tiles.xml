@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tiles_drawer_empty">The drawer is empty</string>
+    <string name="tiles_drawer_open">Open</string>
+    <string name="tiles_drawer_closed">Closed</string>
+    <string name="tiles_new_pill">NEW</string>
+    <string name="tiles_new_description">New app</string>
+    <string name="tiles_goal_description">Daily goal: %1$d min</string>
+    <string name="tiles_dot_description">Has notifications</string>
+    <string name="tiles_locked_description">Locked</string>
+    <string name="tiles_more_actions">More actions</string>
+
+    <string name="tiles_empty_title">No drawers yet</string>
+    <string name="tiles_empty_text">Swipe up to see all your apps, or sort them into drawers.</string>
+    <string name="tiles_empty_categorize">Auto-categorize apps</string>
+
+    <string name="tiles_dock_hint">Drag apps here to keep them in reach</string>
+    <string name="tiles_dock_full">The dock is full</string>
+    <string name="tiles_dock_already">This app is already in your Dock</string>
+
+    <string name="tiles_clear">Clear</string>
+    <string name="tiles_hide">Hide</string>
+    <string name="tiles_dock">Dock</string>
+    <string name="tiles_select">Select</string>
+    <string name="tiles_usage_goal">Usage goal</string>
+    <string name="tiles_dashboard">App dashboard</string>
+    <string name="tiles_uninstall">Uninstall</string>
+    <string name="tiles_lock">Lock</string>
+    <string name="tiles_unlock">Unlock</string>
+    <string name="tiles_sort">Sort</string>
+    <string name="tiles_unsort">Unsort</string>
+    <string name="tiles_edit">Edit</string>
+    <string name="tiles_settings">Settings</string>
+    <string name="tiles_wallpaper">Wallpaper</string>
+    <plurals name="tiles_selected">
+        <item quantity="one">%1$d app selected</item>
+        <item quantity="other">%1$d apps selected</item>
+    </plurals>
+    <string name="tiles_selection_clear">End selection</string>
+
+    <string name="tiles_rename_title">Rename drawer</string>
+    <string name="tiles_name_hint">e.g. Essentials, Favorites</string>
+    <string name="tiles_name_rule">Minimum 1 character, max. %1$d characters</string>
+    <string name="tiles_delete_title">Delete %1$s?</string>
+    <string name="tiles_delete_text">The apps stay installed. You still find them in the app drawer.</string>
+    <string name="tiles_lock_service_title">Accessibility service</string>
+    <string name="tiles_lock_service_text">To lock the screen, switch on Fractions in the accessibility settings of Android.</string>
+
+    <string name="tiles_add_drawer_text">Select a category to have matching apps grouped into a new drawer, or make your own. You can edit and delete drawers at any time.</string>
+    <string name="tiles_custom_drawer">Custom drawer</string>
+    <string name="tiles_search_apps">Search apps</string>
+    <string name="tiles_no_app_found">No app found</string>
+    <string name="tiles_no_apps">No apps to show</string>
+    <plurals name="tiles_confirm_apps">
+        <item quantity="one">Confirm %1$d app</item>
+        <item quantity="other">Confirm %1$d apps</item>
+    </plurals>
+
+    <string name="tiles_open_locked_app">Open locked app</string>
+    <string name="tiles_open_locked_drawer">Open locked drawer</string>
+    <string name="tiles_change_lock">Change lock</string>
+
+    <string name="tiles_hidden_title">Hidden apps</string>
+    <string name="tiles_hidden_empty">You have no hidden apps.</string>
+    <string name="tiles_hidden_empty_text">Hold an app in the app drawer and choose Hide.</string>
+    <string name="tiles_unhide">Unhide</string>
+    <string name="tiles_unhidden">App is visible again. If it is in no drawer, look in the drawer New</string>
+
+    <string name="tiles_search_choose_engine_hint">Choose a search engine for the web</string>
+    <string name="tiles_search_allow_contacts">Allow contacts to find people here</string>
+    <string name="tiles_search_engine_title">Choose Search Engine</string>
+    <string name="tiles_search_engine_text">A web search opens in your browser with this engine. Nothing is sent while you type. Change it at any time in the settings.</string>
+
+    <string name="tiles_dashboard_system_app">System app</string>
+    <string name="tiles_dashboard_installed_from">App installed from %1$s</string>
+    <string name="tiles_dashboard_version">Version %1$s</string>
+    <string name="tiles_dashboard_storage">Storage used</string>
+    <plurals name="tiles_dashboard_data">
+        <item quantity="one">Data used, %1$d day</item>
+        <item quantity="other">Data used, %1$d days</item>
+    </plurals>
+    <string name="tiles_dashboard_unknown">–</string>
+    <string name="tiles_dashboard_usage_title">Usage time</string>
+    <string name="tiles_dashboard_usage_missing">Usage access shows how long you use this app, and how much storage and data it takes.</string>
+    <string name="tiles_dashboard_today">Today</string>
+    <string name="tiles_dashboard_last_week">Last week</string>
+    <string name="tiles_dashboard_not_used">Not used</string>
+    <string name="tiles_dashboard_set_goal">Set usage goal</string>
+    <string name="tiles_dashboard_change_goal">Change usage goal</string>
+    <string name="tiles_dashboard_info">Info</string>
+    <string name="tiles_dashboard_style_title">Tile style</string>
+    <string name="tiles_dashboard_style_classic">Classic</string>
+    <string name="tiles_dashboard_style_dark">Dark highlight</string>
+    <string name="tiles_dashboard_style_bright">Bright highlight</string>
+    <string name="tiles_dashboard_style_marker">Marker</string>
+    <string name="tiles_dashboard_mute">Mute</string>
+    <string name="tiles_dashboard_icon">Icon</string>
+    <string name="tiles_dashboard_icon_title">Custom icon</string>
+    <string name="tiles_dashboard_icon_text">Choose another picture, or go back to the normal icon.</string>
+    <string name="tiles_dashboard_icon_choose">Choose picture</string>
+    <string name="tiles_dashboard_icon_remove">Normal icon</string>
+    <string name="tiles_dashboard_icon_failed">This picture cannot be used</string>
+</resources>

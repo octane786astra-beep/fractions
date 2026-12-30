@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_name">Fractions</string>
+    <string name="settings_name_version">V%1$s</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_open">Open</string>
+    <string name="settings_closed">Closed</string>
+
+    <string name="settings_general">General</string>
+    <string name="settings_tiles">Tiles</string>
+    <string name="settings_conversations">Conversations</string>
+    <string name="settings_root">Root</string>
+    <string name="settings_search">Search</string>
+    <string name="settings_wellbeing">Screen time</string>
+    <string name="settings_permissions">Permissions</string>
+    <string name="settings_about">About</string>
+
+    <!-- General -->
+    <string name="settings_restart">Restart Fractions</string>
+    <string name="settings_onboarding">Onboarding</string>
+    <string name="settings_home_app">Change home app</string>
+    <string name="settings_haptics">Haptic feedback</string>
+    <string name="settings_haptics_enabled">Enabled</string>
+    <string name="settings_haptics_disabled">Disabled</string>
+    <string name="settings_haptics_system">Follow system settings</string>
+    <string name="settings_haptics_drawer">Enable in app drawer</string>
+    <string name="settings_icons">Icon pack</string>
+    <string name="settings_icons_plain">Plain icons</string>
+    <string name="settings_icons_plain_text">Simple icons in one colour</string>
+    <string name="settings_icons_system">System icons</string>
+    <string name="settings_icons_system_text">The icons that the apps bring along</string>
+    <string name="settings_icons_none">Icon packs that you install appear here.</string>
+    <string name="settings_grayscale">Grayscale</string>
+    <string name="settings_grayscale_text">Shows icons that have colours in grey</string>
+    <string name="settings_theming">Theming options</string>
+    <string name="settings_theming_text">Hold the icon at the end of the search bar to switch between Dark, Light, Sun and Focus.</string>
+    <string name="settings_follow_system">Follow the theme of the phone</string>
+    <string name="settings_follow_system_text">Dark and Light follow your phone</string>
+    <string name="settings_blur">Blurred backgrounds</string>
+    <string name="settings_navbar">Ignore height of navigation bar</string>
+
+    <!-- Wallpapers -->
+    <string name="settings_wallpapers">Wallpapers</string>
+    <string name="settings_wallpapers_included">Included wallpapers</string>
+    <string name="settings_wallpapers_custom">Your own wallpaper</string>
+    <string name="settings_wallpaper_light">Light</string>
+    <string name="settings_wallpaper_dark">Dark</string>
+    <string name="settings_wallpaper_select_light">Select light</string>
+    <string name="settings_wallpaper_select_dark">Select dark</string>
+    <string name="settings_wallpaper_change">Change image</string>
+    <string name="settings_wallpaper_apply_light">Set light wallpaper on phone</string>
+    <string name="settings_wallpaper_apply_dark">Set dark wallpaper on phone</string>
+    <string name="settings_wallpaper_apply_text">Choose where Android should show this wallpaper.</string>
+    <string name="settings_wallpaper_only">Wallpaper only</string>
+    <string name="settings_wallpaper_lock">Wallpaper &amp; lock screen</string>
+    <string name="settings_wallpaper_applied">Wallpaper applied</string>
+    <string name="settings_wallpaper_failed">The wallpaper could not be applied</string>
+    <string name="settings_image_failed">This image cannot be opened</string>
+
+    <!-- Tiles -->
+    <string name="settings_backup">Backup &amp; restore</string>
+    <string name="settings_backup_title">Backup</string>
+    <string name="settings_backup_text">Save drawers, dock and hidden apps to a file</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_backup_done">Backup saved</string>
+    <string name="settings_backup_failed">The backup could not be saved</string>
+    <string name="settings_restore">Restore</string>
+    <string name="settings_restore_text">Load drawers, dock and hidden apps from a file</string>
+    <string name="settings_restore_confirm">Restore this backup?</string>
+    <string name="settings_restore_confirm_text">This will overwrite your current layout, including all drawers, your dock and hidden apps.</string>
+    <string name="settings_restore_done">Tiles restored</string>
+    <string name="settings_restore_failed">This file is not a Fractions backup</string>
+    <string name="settings_reset">Reset</string>
+    <string name="settings_reset_text">Removes all drawers and empties the dock</string>
+    <string name="settings_reset_confirm">Reset Tiles?</string>
+    <string name="settings_reset_confirm_text">Your drawers and dock are deleted, and hidden apps are shown again. This cannot be undone. All apps stay in the app drawer.</string>
+    <string name="settings_reset_done">Tiles reset</string>
+    <string name="settings_categorize">Sort apps into drawers</string>
+    <string name="settings_categorize_text">All your drawers are replaced by new ones, sorted by category. Save a backup first if you want to go back. Continue?</string>
+    <string name="settings_start">Start</string>
+    <string name="settings_categorize_done">Your apps are sorted into drawers</string>
+    <string name="settings_drawers">Drawers</string>
+    <string name="settings_text_size">Text size</string>
+    <string name="settings_text_size_text">Drawer and app names on the home page</string>
+    <string name="settings_text_size_drawers">Drawer names</string>
+    <string name="settings_text_size_apps">App names</string>
+    <string name="settings_text_size_reset">Back to normal size</string>
+    <string name="settings_text_size_sample">Productivity</string>
+    <string name="settings_text_size_sample_app">Calendar</string>
+    <string name="settings_percent">%1$d%%</string>
+    <string name="settings_drawers_vertical">Vertical alignment</string>
+    <string name="settings_drawers_horizontal">Horizontal alignment</string>
+    <string name="settings_top">Top</string>
+    <string name="settings_center">Center</string>
+    <string name="settings_bottom">Bottom</string>
+    <string name="settings_left">Left</string>
+    <string name="settings_drawer_icons">Show drawer icons</string>
+    <string name="settings_large_tiles">Use large tiles</string>
+    <string name="settings_permanent">No dots for permanent notifications</string>
+    <string name="settings_pull_down">Pull down to open notifications</string>
+    <string name="settings_double_tap">Double tap to lock the screen</string>
+    <string name="settings_double_tap_missing">Needs the accessibility service</string>
+    <string name="settings_hidden_apps">Hidden apps</string>
+
+    <!-- Conversations -->
+    <string name="settings_conversations_setup">Conversations setup</string>
+    <string name="settings_chat_apps">Supported apps</string>
+    <string name="settings_chat_apps_text">Conversations shows messages from the apps you select here.</string>
+    <string name="settings_chat_app_missing">Not installed</string>
+    <plurals name="settings_chat_apps_count">
+        <item quantity="one">%1$d app selected</item>
+        <item quantity="other">%1$d apps selected</item>
+    </plurals>
+    <string name="settings_tags">Manage tags</string>
+    <string name="settings_replace">Use Fractions notifications</string>
+    <string name="settings_replace_text">Hides the notifications of your messaging apps and shows one of our own instead</string>
+    <string name="settings_replace_silent">Fractions may not send notifications yet, so messages appear only in Conversations</string>
+    <string name="settings_replace_missing">Needs notification access</string>
+    <string name="settings_real_apps">Real apps</string>
+    <string name="settings_real_apps_text">Test build: read your own chat apps, not only the test app</string>
+
+    <!-- Root -->
+    <string name="settings_units">Weather units</string>
+    <string name="settings_metric">Metric</string>
+    <string name="settings_metric_text">°C, km/h</string>
+    <string name="settings_imperial">Imperial</string>
+    <string name="settings_imperial_text">°F, mph</string>
+    <string name="settings_gray_widgets">Widgets in grey</string>
+    <string name="settings_pinned">Show pinned cards in Root</string>
+
+    <!-- Search -->
+    <string name="settings_engine">Search engine</string>
+    <string name="settings_engine_text">A web search opens in your browser with this engine. Nothing is sent while you type.</string>
+    <string name="settings_engine_none">None</string>
+    <string name="settings_search_hidden">Display hidden apps</string>
+
+    <!-- Digital Wellbeing -->
+    <string name="settings_goals">Usage Goals</string>
+    <string name="settings_goals_none">No goals set</string>
+    <plurals name="settings_goals_more">
+        <item quantity="one">%1$s, and %2$d more app</item>
+        <item quantity="other">%1$s, and %2$d more apps</item>
+    </plurals>
+
+    <!-- Permissions -->
+    <string name="settings_permissions_text">Tap to grant or revoke a permission. Long press to see what it is for.</string>
+    <string name="settings_permission_granted">Granted</string>
+    <string name="settings_permission_missing">Not granted</string>
+    <string name="settings_permission_details">Show details</string>
+    <string name="settings_permission_use">What it is used for</string>
+    <string name="settings_permission_change">Change in system settings</string>
+    <string name="settings_permission_notifications">Notifications</string>
+    <string name="settings_permission_notifications_use">Conversations: receive messages and reply to them.\n\nRoot: control what is playing in the Media Player card.\n\nTiles: show a dot on apps with notifications.</string>
+    <string name="settings_permission_usage">App usage access</string>
+    <string name="settings_permission_usage_use">Screen time: keep your usage goals.\n\nTiles: show how long you used each app, and how much storage and data it takes.</string>
+    <string name="settings_permission_overlay">Display over apps</string>
+    <string name="settings_permission_overlay_use">Screen time: show an alert over an app when you reach its goal.</string>
+    <string name="settings_permission_contacts">Contacts</string>
+    <string name="settings_permission_contacts_use">Search: find your contacts by name.</string>
+    <string name="settings_permission_accessibility">Accessibility service</string>
+    <string name="settings_permission_send">Send notifications</string>
+    <string name="settings_permission_send_use">Screen time: alert you when Fractions cannot display over other apps.\n\nConversations: replace the notifications of your messaging apps, if you switch that on.</string>
+    <string name="settings_permission_location">Location</string>
+    <string name="settings_permission_location_use">Root: show the weather where you are. Only your approximate location is used. You can also type a city.</string>
+
+    <!-- About -->
+    <string name="settings_licences">Licences</string>
+    <string name="settings_licences_text">Open source work used in this app</string>
+    <string name="settings_licences_libraries">Kotlin, Jetpack (Compose, Room, DataStore and others), Dagger Hilt, OkHttp and Coil are used under the Apache License 2.0.</string>
+    <string name="settings_licences_font">Inter typeface</string>
+    <string name="settings_licences_inter" translatable="false">Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL\n\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n\nPREAMBLE The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.\n\nDEFINITIONS \"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may include source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.\n\nPERMISSION &amp; CONDITIONS Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.\n\n5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.\n\nTERMINATION This license becomes null and void if any of the above conditions are not met.\n\nDISCLAIMER THE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.</string>
+    <string name="settings_version">Version</string>
+</resources>

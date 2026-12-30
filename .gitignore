@@ -1,0 +1,19 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+*.aab
+
+# Keys
+*.jks
+*.keystore
+keystore.properties
+
+# Editors
+.idea/
+*.iml
+.DS_Store
+.cxx/
+captures/

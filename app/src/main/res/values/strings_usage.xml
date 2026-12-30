@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- List of goals -->
+    <string name="usage_title">Usage Goals</string>
+    <string name="usage_reminders">Reminders</string>
+    <string name="usage_reminders_text">A short note five minutes before a limit</string>
+    <string name="usage_reminders_off">Reminders are off. You can turn them on under Usage Goals.</string>
+    <string name="usage_your_goals">Your goals</string>
+    <string name="usage_no_goals">No goals set</string>
+    <string name="usage_no_goals_text">Choose an app below to set its daily limit.</string>
+    <string name="usage_all_apps">All apps</string>
+    <string name="usage_search">Search apps</string>
+    <string name="usage_alphabetical">Alphabetical order</string>
+    <string name="usage_no_apps">No apps found</string>
+    <string name="usage_today">%1$s today</string>
+    <string name="usage_today_under_minute">Less than 2min today</string>
+    <string name="usage_not_used_today">Not used today</string>
+    <string name="usage_daily_limit">Daily limit: %1$s</string>
+
+    <!-- Permissions -->
+    <string name="usage_enable_title">Enable Usage Goals</string>
+    <string name="usage_no_alert">Alerts need “Display over apps” or “Notifications” switched on.</string>
+    <string name="usage_enable_text">Set a daily limit for an app, and Fractions tells you when you reach it.</string>
+    <string name="usage_access_title">App usage time</string>
+    <string name="usage_access_text">Counts the time you spend in each app</string>
+    <string name="usage_overlay_title">Display over apps</string>
+    <string name="usage_overlay_text">Shows a reminder when a limit is reached</string>
+    <string name="usage_notifications_title">Notifications</string>
+    <string name="usage_notifications_text">Used for alerts when Fractions cannot display over apps</string>
+    <string name="usage_accessibility_title">Accessibility service</string>
+    <string name="usage_accessibility_text">Notices at once which app is open. Without it, Fractions looks now and then and shows a silent notification.</string>
+    <string name="usage_access_missing">Usage access is off</string>
+    <string name="usage_access_missing_text">Fractions needs it to count the time you spend in each app. Your limits are kept, but not watched.</string>
+    <string name="usage_better_alerts">Improve your alerts</string>
+
+    <!-- Picker -->
+    <string name="usage_set_title">Set Usage Goal</string>
+    <string name="usage_edit_title">Edit Usage Goal</string>
+    <string name="usage_set_text">How long may you use %1$s each day?</string>
+    <string name="usage_okay">Okay</string>
+    <string name="usage_saved">Usage goal set to %1$s</string>
+    <string name="usage_cleared">Usage goal cleared</string>
+    <string name="usage_wheel_hours">Hours</string>
+    <string name="usage_wheel_minutes">Minutes</string>
+    <string name="usage_unit_hours">h</string>
+    <string name="usage_unit_minutes">min</string>
+    <string name="usage_goal_hours">%1$dh</string>
+    <string name="usage_goal_minutes">%1$dmin</string>
+    <string name="usage_goal_hours_minutes">%1$dh %2$dmin</string>
+
+    <!-- Sheet over the app -->
+    <string name="usage_breath">Time is up for today</string>
+    <string name="usage_almost">Almost time to stop</string>
+    <string name="usage_reached_text">You have used %1$s for as long as you planned. How about something else now?</string>
+    <string name="usage_warning_text">%1$d min left for %2$s today.</string>
+    <string name="usage_return_home">Go to home screen</string>
+    <string name="usage_snooze">10 more minutes</string>
+    <string name="usage_stop_reminders">Turn reminders off</string>
+
+    <!-- Notifications -->
+    <string name="usage_notification_title">Usage goal</string>
+    <string name="usage_notification_reached">You have used %1$s for as long as you planned today.</string>
+    <string name="usage_channel_alerts">Usage goals</string>
+    <string name="usage_channel_watching">Watching usage goals</string>
+    <string name="usage_watching_title">Usage goals are on</string>
+    <string name="usage_watching_text">Fractions looks which app is open to keep your daily limits.</string>
+</resources>

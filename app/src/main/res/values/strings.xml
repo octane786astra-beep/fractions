@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fractions</string>
+
+    <string name="hint_search">Tap to search</string>
+    <string name="hint_search_conversations">Tap to search conversations</string>
+    <string name="input_bar_icon">Search. Hold for quick actions</string>
+
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_sun">Sun</string>
+    <string name="theme_focus">Focus</string>
+    <string name="theme_default">Default theme</string>
+    <string name="quick_add_drawer">Add drawer</string>
+    <string name="quick_add_widget">Add widget</string>
+    <string name="quick_new_tag">New tag</string>
+    <string name="quick_settings_tiles">Tiles Settings</string>
+    <string name="quick_settings_root">Root Settings</string>
+    <string name="quick_settings_conversations">Conversations Settings</string>
+
+    <string name="category_creativity">Creativity</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_family">Family</string>
+    <string name="category_finance">Finance</string>
+    <string name="category_games">Games</string>
+    <string name="category_lifestyle">Lifestyle</string>
+    <string name="category_messaging">Messaging</string>
+    <string name="category_mobility">Mobility</string>
+    <string name="category_productivity">Productivity</string>
+    <string name="category_social">Social</string>
+    <string name="drawer_new">New</string>
+
+    <string name="wallpaper_forms">Forms</string>
+    <string name="wallpaper_dunes">Dunes</string>
+    <string name="wallpaper_folds">Folds</string>
+    <string name="wallpaper_orbit">Orbit</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="done">Done</string>
+    <string name="next">Next</string>
+    <string name="delete">Delete</string>
+    <string name="remove">Remove</string>
+    <string name="rename">Rename</string>
+    <string name="confirm">Confirm</string>
+    <string name="continue_label">Continue</string>
+    <string name="skip">Skip</string>
+    <string name="grant_access">Grant access</string>
+
+    <string name="usage_minutes">%1$dmin</string>
+    <string name="usage_hours">%1$dh 0</string>
+    <string name="usage_hours_minutes">%1$dh %2$d</string>
+
+    <string name="no_app_can_open">No app on this phone can open this</string>
+    <string name="auth_no_screen_lock">Set up a screen lock on your phone to use this</string>
+    <string name="accessibility_summary">Usage goals and double tap to lock</string>
+    <string name="accessibility_description">Lets Fractions see which app is open, to remind you of your usage goals, and lock the screen when you double tap the home screen. It cannot read what is on the screen, and nothing leaves your phone.</string>
+</resources>

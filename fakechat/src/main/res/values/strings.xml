@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Fake Chat</string>
+  <string name="intro">Posts test chat notifications. Nothing leaves this phone.</string>
+
+  <string name="person_me">You</string>
+  <string name="person_mia">Mia Hart</string>
+  <string name="person_leo">Leo Brandt</string>
+  <string name="person_priya">Priya Nair</string>
+  <string name="person_tom">Tom Okoye</string>
+  <string name="group_hike">Weekend Hike</string>
+
+  <string name="allow_notifications">Allow notifications</string>
+  <string name="message_from">Message from %1$s</string>
+  <string name="group_message">Group message</string>
+  <string name="burst">Burst of 5</string>
+  <string name="resend_last">Re-send last</string>
+  <string name="clear_all">Clear all</string>
+  <string name="nothing_to_resend">Send a message first</string>
+
+  <string name="replies_title">Replies received</string>
+  <string name="replies_empty">No replies yet</string>
+  <string name="reply_line">%1$s, %2$s\n%3$s</string>
+
+  <string name="channel_messages">Messages</string>
+  <string name="summary_title">New messages</string>
+  <string name="action_reply">Reply</string>
+
+  <string-array name="direct_messages">
+    <item>Hi, are you around later?</item>
+    <item>I found the book you were looking for.</item>
+    <item>Lunch at one?</item>
+    <item>The train is ten minutes late.</item>
+    <item>Can you send me the address again?</item>
+    <item>Thanks, that worked!</item>
+    <item>I will call you after the meeting. It may take a little longer than planned, so please do not wait for me with dinner.</item>
+  </string-array>
+
+  <string-array name="group_messages">
+    <item>Who is bringing the map?</item>
+    <item>Weather looks good for Saturday.</item>
+    <item>Meet at the car park at eight.</item>
+    <item>I can take three people in my car.</item>
+    <item>Do not forget proper shoes.</item>
+    <item>I will pack sandwiches for everyone.</item>
+  </string-array>
+</resources>

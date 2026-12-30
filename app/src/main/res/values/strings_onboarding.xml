@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_skip">Skip for now</string>
+    <string name="onboarding_grant">Grant permission</string>
+    <string name="onboarding_progress">Step %1$d of %2$d</string>
+
+    <string name="onboarding_welcome">Welcome to</string>
+    <string name="onboarding_welcome_text">Your apps, widgets and chats on three calm pages. See where your time goes, and set limits that suit you.</string>
+    <string name="onboarding_start">Get started</string>
+
+    <string name="onboarding_guess">How long is your day on the phone?</string>
+    <string name="onboarding_guess_text">Take a guess: how much time do you spend on it on a normal day?</string>
+    <string name="onboarding_hours">Hours</string>
+    <string name="onboarding_minutes">Minutes</string>
+    <string name="onboarding_unit_hours">h</string>
+    <string name="onboarding_unit_minutes">min</string>
+    <string name="onboarding_time_minutes">%1$dmin</string>
+    <string name="onboarding_time_hours">%1$dh %2$dmin</string>
+
+    <string name="onboarding_check">Compare with your phone</string>
+    <string name="onboarding_check_text">Android keeps count of the time you spend in apps. Allow access to it to see your real average. The numbers stay on this phone.</string>
+    <string name="onboarding_check_loading">Adding up the last seven days.</string>
+    <string name="onboarding_no_data">Nothing to compare yet</string>
+    <string name="onboarding_no_data_text">Your phone has no usage times from the last days. They appear on your tiles as soon as there are some.</string>
+    <string name="onboarding_nailed">Spot on!</string>
+    <string name="onboarding_lower">Less than you thought</string>
+    <string name="onboarding_higher">It is more than you thought</string>
+    <plurals name="onboarding_days">
+        <item quantity="one">Over a year, that adds up to about %1$d full day. Let\'s see where you can win some of it back.</item>
+        <item quantity="other">Over a year, that adds up to about %1$d full days. Let\'s see where you can win some of them back.</item>
+    </plurals>
+    <string name="onboarding_actual_text">Your average was %1$s a day.</string>
+    <string name="onboarding_your_guess">Your guess</string>
+    <string name="onboarding_actual">Actual time</string>
+    <string name="onboarding_unknown">\?</string>
+
+    <string name="onboarding_apps">Which apps take too much of your time?</string>
+    <string name="onboarding_apps_text">Pick up to three apps.</string>
+    <string name="onboarding_apps_suggested">Suggested</string>
+    <string name="onboarding_apps_yours">Your apps</string>
+    <string name="onboarding_apps_more">Others can follow later</string>
+
+    <string name="onboarding_goals">Give them a limit</string>
+    <string name="onboarding_goals_text">Choose how long you want to use each app per day. You can change this at any time in the settings.</string>
+    <string name="onboarding_goals_none">No limit</string>
+    <string name="onboarding_goals_permissions">Two permissions are needed to keep an eye on your limits.</string>
+    <string name="onboarding_usage_title">App usage time</string>
+    <string name="onboarding_usage_text">Counts the time you spend in each app</string>
+    <string name="onboarding_overlay_title">Display over apps</string>
+    <string name="onboarding_overlay_text">Shows a reminder when a limit is reached</string>
+
+    <string name="onboarding_break">Halfway there</string>
+    <string name="onboarding_break_text">Next, the look of your home screen.</string>
+
+    <string name="onboarding_wallpaper">Pick a wallpaper</string>
+    <string name="onboarding_wallpaper_text">Quiet shapes that leave room for your apps.</string>
+
+    <string name="onboarding_icons">Quieter icons</string>
+    <string name="onboarding_icons_text">Icons in a single colour call for less attention.</string>
+    <string name="onboarding_icons_apply">Use plain icons</string>
+
+    <string name="onboarding_categories">What do you want close at hand?</string>
+    <string name="onboarding_categories_text">Each category you choose becomes a drawer on your home screen.</string>
+    <string name="onboarding_existing">You already have drawers</string>
+    <string name="onboarding_existing_text">Overwrite replaces all your drawers with the categories you chose. Skip keeps your drawers as they are.</string>
+    <string name="onboarding_overwrite">Overwrite</string>
+
+    <string name="onboarding_home">Your home screen is ready</string>
+    <string name="onboarding_home_text">Make Fractions your home app, so that the Home button always brings you here.</string>
+    <string name="onboarding_home_ready">Fractions is your home app. Everything is ready.</string>
+    <string name="onboarding_make_default">Set as home app</string>
+    <string name="onboarding_sure">Not yet?</string>
+    <string name="onboarding_sure_text">Until Fractions is your home app, the Home button opens your old home screen. You can change this later in the settings.</string>
+    <string name="onboarding_try">Set it now</string>
+    <string name="onboarding_later">Later</string>
+</resources>

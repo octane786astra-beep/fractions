@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cards -->
+    <string name="root_weather">Weather</string>
+    <string name="root_calculator">Calculator</string>
+    <string name="root_media_player">Media Player</string>
+    <string name="root_converter">Converter</string>
+    <string name="root_notes">Notes</string>
+    <string name="root_hosted_widget">Widget</string>
+    <string name="root_card_open">Open</string>
+    <string name="root_card_closed">Closed</string>
+    <string name="root_card_menu">Card menu</string>
+    <string name="root_fold">Fold</string>
+    <string name="root_resize_handle">Drag up or down to change the height</string>
+    <string name="root_pin">Pin</string>
+    <string name="root_unpin">Unpin</string>
+    <string name="root_resize">Resize</string>
+    <string name="root_rename_title">Rename widget</string>
+    <string name="root_empty">Hold the search icon and slide up to “Add widget”</string>
+    <string name="root_pin_too_many">At most %1$d widgets can be pinned.</string>
+    <string name="root_pin_too_high">There is no room for another pinned widget.</string>
+    <string name="root_already_pinned">This widget is already pinned to Tiles.</string>
+    <string name="root_retry">Try again</string>
+    <string name="root_yes">Yes</string>
+    <string name="root_no">No</string>
+    <string name="root_percent">%1$d%%</string>
+
+    <!-- Answers that were saved before the phone went offline -->
+    <string name="root_offline">Offline. Last updated %1$s</string>
+    <plurals name="root_age_minutes">
+        <item quantity="one">%1$d minute ago</item>
+        <item quantity="other">%1$d minutes ago</item>
+    </plurals>
+    <plurals name="root_age_hours">
+        <item quantity="one">%1$d hour ago</item>
+        <item quantity="other">%1$d hours ago</item>
+    </plurals>
+    <plurals name="root_age_days">
+        <item quantity="one">%1$d day ago</item>
+        <item quantity="other">%1$d days ago</item>
+    </plurals>
+
+    <!-- Add a widget -->
+    <string name="root_picker_title">Add a widget</string>
+    <string name="root_picker_own">Fractions</string>
+    <plurals name="root_picker_count">
+        <item quantity="one">%1$d widget</item>
+        <item quantity="other">%1$d widgets</item>
+    </plurals>
+    <string name="root_picker_none">No widgets found</string>
+    <string name="root_picker_clear">Clear search</string>
+    <string name="root_picker_add">Add %1$s</string>
+    <string name="root_picker_add_button">Add</string>
+    <string name="root_picker_page">%1$d / %2$d</string>
+    <string name="root_hosted_gone">This widget is no longer available. Its app may have been removed.</string>
+    <string name="root_hosted_not_set_up">Its setup was not finished, so the widget was not added</string>
+    <string name="root_hosted_failed">This widget could not be added</string>
+
+    <!-- Sample content of our own cards in the picker -->
+    <string name="root_sample_city">Lisbon</string>
+    <string name="root_sample_track">Morning Walk</string>
+    <string name="root_sample_artist">The Paper Boats</string>
+    <string name="root_sample_album">Small Hours</string>
+    <string name="root_sample_note_1">Groceries</string>
+    <string name="root_sample_note_1_text">Tomatoes, basil, bread, olive oil and something sweet for Sunday</string>
+    <string name="root_sample_note_2">Weekend</string>
+    <string name="root_sample_note_2_text">Repair the bike, call home, finish the book</string>
+
+    <!-- Weather -->
+    <string name="root_weather_no_place">Choose a city to see its weather, or use your current location.</string>
+    <string name="root_weather_choose">Choose a city</string>
+    <string name="root_weather_here">Current location</string>
+    <string name="root_weather_failed">No forecast for %1$s. Check your internet connection.</string>
+    <string name="root_weather_change_place">%1$s. Tap to change the city</string>
+    <string name="root_weather_more">Show the week</string>
+    <string name="root_weather_less">Hide the week</string>
+    <string name="root_weather_today">today</string>
+    <string name="root_weather_tomorrow">tomorrow</string>
+    <string name="root_weather_today_title">Today</string>
+    <string name="root_weather_week">This week</string>
+    <string name="root_weather_rain">Chance of rain</string>
+    <string name="root_weather_humidity">Humidity</string>
+    <string name="root_weather_wind">Wind</string>
+    <string name="root_weather_high">High</string>
+    <string name="root_weather_low">Low</string>
+    <string name="root_weather_chart">Temperature today and tomorrow, between %1$s and %2$s</string>
+    <string name="root_weather_source">Weather data by Open-Meteo.com</string>
+    <string name="root_degrees">%1$d°</string>
+    <string name="root_wind_kmh">%1$d km/h</string>
+    <string name="root_wind_mph">%1$d mph</string>
+    <string name="root_sky_clear">Clear</string>
+    <string name="root_sky_partly">Partly cloudy</string>
+    <string name="root_sky_cloudy">Cloudy</string>
+    <string name="root_sky_fog">Fog</string>
+    <string name="root_sky_rain">Rain</string>
+    <string name="root_sky_snow">Snow</string>
+    <string name="root_sky_thunder">Thunderstorm</string>
+    <string name="root_city_title">Add city</string>
+    <string name="root_city_hint">Search</string>
+    <string name="root_city_use_location">Use my current location</string>
+    <string name="root_city_location_needed">Asks for access to your approximate location</string>
+    <string name="root_city_location_failed">Your location was not found. Check that location is switched on, or type a city.</string>
+    <string name="root_city_failed">The search did not work. Check your internet connection.</string>
+    <string name="root_city_none">No city found with this name</string>
+
+    <!-- Notes -->
+    <string name="root_note_new">New note</string>
+    <string name="root_note_title">Title</string>
+    <string name="root_note_text">Take a note</string>
+    <string name="root_note_untitled">Untitled</string>
+    <string name="root_notes_empty">No notes yet</string>
+    <string name="root_notes_empty_text">Tap the pencil to write one.</string>
+    <string name="root_notes_back">Back to all notes</string>
+    <string name="root_note_delete_question">Are you sure?</string>
+
+    <!-- Media Player -->
+    <string name="root_media_nothing">Nothing is playing</string>
+    <string name="root_media_nothing_text">Music and videos show up here once you start them.</string>
+    <string name="root_media_no_access">Permission required</string>
+    <string name="root_media_no_access_text">The “Notification Access” permission is required to display and control your media</string>
+    <string name="root_media_open">Open the player</string>
+    <string name="root_media_play">Play</string>
+    <string name="root_media_pause">Pause</string>
+    <string name="root_media_next">Next track</string>
+    <string name="root_media_previous">Previous track</string>
+    <string name="root_media_position">Position in the track</string>
+
+    <!-- Calculator -->
+    <string name="root_calc_0" translatable="false">0</string>
+    <string name="root_calc_1" translatable="false">1</string>
+    <string name="root_calc_2" translatable="false">2</string>
+    <string name="root_calc_3" translatable="false">3</string>
+    <string name="root_calc_4" translatable="false">4</string>
+    <string name="root_calc_5" translatable="false">5</string>
+    <string name="root_calc_6" translatable="false">6</string>
+    <string name="root_calc_7" translatable="false">7</string>
+    <string name="root_calc_8" translatable="false">8</string>
+    <string name="root_calc_9" translatable="false">9</string>
+    <string name="root_calc_dot" translatable="false">.</string>
+    <string name="root_calc_ans">Ans</string>
+    <string name="root_calc_add">Plus</string>
+    <string name="root_calc_subtract">Minus</string>
+    <string name="root_calc_multiply">Times</string>
+    <string name="root_calc_divide">Divided by</string>
+    <string name="root_calc_percent">Percent</string>
+    <string name="root_calc_equals">Equals</string>
+    <string name="root_calc_backspace">Delete the last character</string>
+    <string name="root_calc_clear">Clear</string>
+    <string name="root_calc_error">Error</string>
+
+    <!-- Converter -->
+    <string name="root_unit_area">Area</string>
+    <string name="root_unit_length">Length</string>
+    <string name="root_unit_mass">Mass</string>
+    <string name="root_unit_pressure">Pressure</string>
+    <string name="root_unit_speed">Speed</string>
+    <string name="root_unit_temperature">Temperature</string>
+    <string name="root_unit_time">Time</string>
+    <string name="root_unit_volume">Volume</string>
+    <string name="root_unit_change_type">Change what to convert</string>
+    <string name="root_unit_from">From %1$s. Tap to change the unit</string>
+    <string name="root_unit_to">To %1$s. Tap to change the unit</string>
+    <string name="root_unit_value">Value to convert</string>
+    <string name="root_unit_sign">Change between plus and minus</string>
+    <string name="root_unit_sign_symbol" translatable="false">±</string>
+    <string name="root_unit_no_result" translatable="false">–</string>
+    <string name="root_set_up">Set up</string>
+    <string name="root_span">%1$d × %2$d</string>
+    <string name="root_wider">Wider</string>
+    <string name="root_narrower">Narrower</string>
+    <string name="root_taller">Taller</string>
+    <string name="root_lower">Lower</string>
+    <string name="root_one_size">The app allows only one size for this widget</string>
+</resources>

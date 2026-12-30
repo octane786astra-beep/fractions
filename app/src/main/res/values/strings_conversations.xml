@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conversations_title">Conversations</string>
+    <string name="conversations_open_archive">Archived conversations</string>
+    <string name="conversations_setup_card">Complete conversations setup</string>
+    <string name="conversations_select">Select</string>
+    <string name="conversations_unread">Unread</string>
+    <string name="conversations_you">You</string>
+    <string name="conversations_preview_named">%1$s: %2$s</string>
+    <plurals name="conversations_count">
+        <item quantity="one">%1$d conversation</item>
+        <item quantity="other">%1$d conversations</item>
+    </plurals>
+
+    <string name="conversations_filter_unread">Unread</string>
+    <string name="conversations_filter_individual">Individual</string>
+    <string name="conversations_filter_group">Group</string>
+    <string name="conversations_tag_name">#%1$s</string>
+
+    <string name="conversations_empty">Hello</string>
+    <string name="conversations_empty_text">Your chats appear here as soon as the first message arrives. Make sure that notifications are on for each messaging app you use.</string>
+    <string name="conversations_no_access">Notification access is off</string>
+    <string name="conversations_no_access_text">Conversations are built from the notifications of your messaging apps. Turn on access in the setup above.</string>
+    <string name="conversations_search_none">No conversation fits your search</string>
+    <string name="conversations_empty_unread">No unread conversations</string>
+    <string name="conversations_empty_individual">No individual conversations</string>
+    <string name="conversations_empty_group">No group conversations</string>
+    <string name="conversations_empty_tag">Hold a conversation to give it a tag</string>
+    <string name="conversations_empty_archive">No archived conversations</string>
+    <string name="conversations_empty_archive_text">Long press a conversation to move it here.</string>
+
+    <string name="conversations_mark_read">Mark as read</string>
+    <string name="conversations_tags">Tags</string>
+    <string name="conversations_add_tag">Add tag</string>
+    <string name="conversations_mute">Mute</string>
+    <string name="conversations_unmute">Unmute</string>
+    <string name="conversations_merge">Merge</string>
+    <string name="conversations_unmerge">Unmerge</string>
+    <string name="conversations_pin">Pin</string>
+    <string name="conversations_unpin">Unpin</string>
+    <string name="conversations_archive">Archive</string>
+    <string name="conversations_unarchive">Unarchive</string>
+
+    <string name="conversations_archived">Archived</string>
+    <string name="conversations_unarchived">Moved out of the archive</string>
+    <string name="conversations_muted">Muted</string>
+    <string name="conversations_unmuted">Unmuted</string>
+    <string name="conversations_pinned">Pinned</string>
+    <string name="conversations_unpinned">Unpinned</string>
+    <string name="conversations_removed">Removed</string>
+    <string name="conversations_merged">Conversations merged</string>
+    <string name="conversations_unmerged">Conversations separated</string>
+    <string name="conversations_merge_group">Groups cannot be merged</string>
+    <string name="conversations_merge_same_app">Only conversations from different apps can be merged</string>
+
+    <string name="conversations_rename_hint">Original name</string>
+    <plurals name="conversations_remove_title">
+        <item quantity="one">Remove conversation?</item>
+        <item quantity="other">Remove %1$d conversations?</item>
+    </plurals>
+    <string name="conversations_remove_text">The messages are deleted here. They stay in the messaging app.</string>
+    <string name="conversations_merge_title">Merge conversations</string>
+    <string name="conversations_merge_text">Choose the name and photo to keep.</string>
+    <string name="conversations_unmerge_title">Unmerge conversation</string>
+    <string name="conversations_unmerge_text">The merged conversations will be separated again.</string>
+
+    <string name="conversations_choose_tags">Choose tags</string>
+    <string name="conversations_choose_tags_for">For your conversation with %1$s</string>
+    <plurals name="conversations_choose_tags_many">
+        <item quantity="one">For %1$d conversation</item>
+        <item quantity="other">For %1$d conversations</item>
+    </plurals>
+    <string name="conversations_no_tags_yet">There are no tags yet. Create the first one.</string>
+    <string name="conversations_new_tag">New</string>
+    <string name="conversations_new_tag_title">New tag</string>
+    <string name="conversations_edit_tag">Edit tag</string>
+    <string name="conversations_tag_editor_text">Choose an icon and a name</string>
+    <string name="conversations_tag_hint">Tag name</string>
+    <string name="conversations_tag_exists">There is already a tag with this name</string>
+    <string name="conversations_save">Save</string>
+    <string name="conversations_no_tags">No tags yet</string>
+    <string name="conversations_no_tags_text">Tags group conversations. Each one gets its own filter above the search bar.</string>
+    <string name="conversations_delete_tag">Delete tag</string>
+    <string name="conversations_delete_tag_text">#%1$s will be deleted. The conversations stay.</string>
+
+    <string name="conversations_open_in">Open in %1$s</string>
+    <string name="conversations_reply_in">Open in %1$s to reply</string>
+    <string name="conversations_reply_with">Reply with %1$s</string>
+    <string name="conversations_message_hint">Message</string>
+    <string name="conversations_send">Send</string>
+    <string name="conversations_reply_failed">This reply could not be sent from here. Open the app to answer.</string>
+    <string name="conversations_message_actions">Message options</string>
+    <string name="conversations_copy">Copy</string>
+    <string name="conversations_today">Today</string>
+    <string name="conversations_yesterday">Yesterday</string>
+    <string name="conversations_media_photo">Photo</string>
+    <string name="conversations_media_gif">GIF</string>
+    <string name="conversations_media_video">Video</string>
+    <string name="conversations_media_audio">Audio</string>
+    <string name="conversations_media_document">Document</string>
+
+    <string name="conversations_channel">Messages</string>
+    <string name="conversations_notification_reply">Reply</string>
+    <string name="conversations_notification_not_sent">Reply not sent, kept as a draft</string>
+
+    <string name="conversations_setup_title">Complete setup</string>
+    <string name="conversations_setup_text">Read and answer the chats of your messaging apps in one place.</string>
+    <string name="conversations_access">Notification access</string>
+    <string name="conversations_access_text">Receive and answer messages here. They are stored on this phone only.</string>
+    <string name="conversations_replace">Use Fractions notifications</string>
+    <string name="conversations_replace_text">Hides the notifications of your messaging apps and shows one of our own instead.</string>
+    <string name="conversations_replace_silent">Fractions may not send notifications yet. Until you allow it, new messages appear only in Conversations.</string>
+    <string name="conversations_real_apps">Real apps</string>
+    <string name="conversations_real_apps_text">Test version: until this is on, only the test app Fake Chat is read.</string>
+    <string name="conversations_apps">Supported apps</string>
+    <string name="conversations_apps_text">New messages from the selected apps are added.</string>
+    <string name="conversations_not_installed">Not installed</string>
+</resources>

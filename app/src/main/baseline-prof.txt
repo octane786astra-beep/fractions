@@ -1,0 +1,7 @@
+HSPLcom/fractions/launcher/MainActivity;->**(**)**
+HSPLcom/fractions/launcher/FractionsApplication;->**(**)**
+HSPLcom/fractions/launcher/shell/**->**(**)**
+HSPLcom/fractions/launcher/core/**->**(**)**
+HSPLcom/fractions/launcher/feature/tiles/**->**(**)**
+HSPLcom/fractions/launcher/feature/root/**->**(**)**
+HSPLcom/fractions/launcher/feature/conversations/**->**(**)**
